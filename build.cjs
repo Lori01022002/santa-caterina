@@ -1,0 +1,1 @@
+const fs=require('fs');fs.mkdirSync('dist',{recursive:true});for(const f of ['index.html','cover.jpg'])fs.copyFileSync(f,'dist/'+f);fs.writeFileSync('dist/cover.mp4',Buffer.concat([0,1,2,3].map(i=>fs.readFileSync('media/cover.part'+i))));
