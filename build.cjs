@@ -1,1 +1,1 @@
-const fs=require('fs');fs.mkdirSync('dist',{recursive:true});for(const f of ['index.html','cover.jpg'])fs.copyFileSync(f,'dist/'+f);fs.writeFileSync('dist/cover.mp4',Buffer.concat([0,1,2,3].map(i=>fs.readFileSync('media/cover.part'+i))));
+const fs=require('fs');fs.mkdirSync('dist',{recursive:true});fs.copyFileSync('index.html','dist/index.html');fs.copyFileSync('cover-kling.jpg','dist/cover-kling.jpg');fs.writeFileSync('dist/cover-kling.mp4',Buffer.concat(Array.from({length:15},(_,i)=>fs.readFileSync('media/kling/part'+i))));
